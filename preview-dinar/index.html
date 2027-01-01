@@ -585,6 +585,7 @@ function zoomAt(t,ci){ if(st.mode!=="edit") return 1; let s=(ci%2)?1.07:1.0;
 const $=id=>document.getElementById(id);
 const tl=$("timeline");
 function render(){
+  if(RENDER) return;
   const cs=clips(); const v=V[st.act]; let c=cs[st.ci];
   if(st.playing&&v.currentTime>=c.b-0.025){
     if(st.ci+1<cs.length){ if(Math.abs(cs[st.ci+1].a-c.b)<0.05) st.ci++; else swapTo(st.ci+1); c=cs[st.ci]; }
@@ -616,7 +617,7 @@ function render(){
   tl.setAttribute("aria-valuenow",t.toFixed(1)); tl.setAttribute("aria-valuemax",dur().toFixed(1));
   highlightRow(t);
 }
-function loop(){ render(); requestAnimationFrame(loop); }
+function loop(){ if(RENDER) return; render(); requestAnimationFrame(loop); }
 function ui(){ $("play").textContent=st.playing?"❚❚ Jeda":"▶ Main"; $("bigplay").hidden=st.playing||st.started; }
 function buildTimeline(){
   const cc=$("tlClips"),mk=$("tlMarks"); cc.innerHTML=""; mk.innerHTML=""; const cs=clips(),D=dur();
@@ -684,7 +685,27 @@ const SZ=document.createElement("div"); SZ.hidden=true; SZ.style.cssText="positi
 SZ.innerHTML=`<div class="sz" style="left:0;top:0;width:540px;height:110px">Bar atas + butang search</div><div class="sz" style="left:456px;top:360px;width:84px;height:410px">Butang like, komen, share</div><div class="sz" style="left:0;top:720px;width:540px;height:240px">Username, caption &amp; muzik TikTok</div><div class="sz" style="left:0;top:110px;width:24px;height:610px"></div>`;
 stage.appendChild(SZ); $("tSafe").onclick=()=>{ SZ.hidden=!SZ.hidden; $("tSafe").setAttribute("aria-pressed",!SZ.hidden); };
 const screen=$("screen");
-new ResizeObserver(()=>{ stage.style.transform=`scale(${screen.clientWidth/540})`; }).observe(screen);
+const RENDER=new URLSearchParams(location.search).has("render");
+if(!RENDER) new ResizeObserver(()=>{ stage.style.transform=`scale(${screen.clientWidth/540})`; }).observe(screen);
+if(RENDER){
+  document.documentElement.style.background="transparent"; document.body.style.cssText="margin:0;padding:0;background:transparent";
+  document.body.appendChild(stage); stage.style.transform="none";
+  document.querySelector("header.top").style.display="none"; document.querySelector(".wrap").style.display="none";
+  window.drawAt=t=>{ let any=false; for(const gx of GFX){ const lt=t-gx.at; if(lt>=0&&lt<gx.dur){ gx.draw(gx.el,lt,gx.dur); any=true; } else gx.el.style.opacity=0; }
+    drawCaps(t,true); if(capEl.style.opacity!=="0") any=true; return any; };
+  window.renderAudio=async()=>{
+    const sr=48000; AC=new OfflineAudioContext(2,Math.ceil(sr*(EDIT_DUR+1)),sr);
+    sfxBus=AC.createGain(); sfxBus.gain.value=0.55; sfxBus.connect(AC.destination);
+    noiseBuf=AC.createBuffer(1,sr*2,sr); const d=noiseBuf.getChannelData(0); let x=12345; for(let i=0;i<d.length;i++){ x=(x*1103515245+12345)%2147483648; d[i]=x/1073741824-1; }
+    for(const e of SFX_EVENTS) SFX[e.n](e.t+0.01);
+    musicBus=null; musicVol=0.5; initMusic(); const ms=AC.createGain(); ms.connect(musicBus);
+    const step=BEAT/2; for(let e=0;e*step<EDIT_DUR;e++) musicEvent(e,e*step+0.03,ms);
+    const buf=await AC.startRendering(); const L=buf.getChannelData(0),R=buf.getChannelData(1);
+    const pcm=new Int16Array(L.length*2); for(let i=0;i<L.length;i++){ pcm[2*i]=Math.max(-1,Math.min(1,L[i]))*32767; pcm[2*i+1]=Math.max(-1,Math.min(1,R[i]))*32767; }
+    let bin=""; const u8=new Uint8Array(pcm.buffer); for(let i=0;i<u8.length;i+=32768) bin+=String.fromCharCode.apply(null,u8.subarray(i,i+32768));
+    return {sr,b64:btoa(bin)};
+  };
+}
 
 /* Boot */
 function onReady(){ $("loading").hidden=true; render(); }
