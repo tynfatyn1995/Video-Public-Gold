@@ -102,7 +102,7 @@ header.top h1 span{color:var(--gold)}
 
 /* ---------- On-video graphics (540x960 design space) ---------- */
 .ov{position:absolute;opacity:0}
-.cap{position:absolute;left:36px;right:96px;top:596px;text-align:center;font-family:var(--f-display);font-size:40px;line-height:1.05;color:#fff;text-transform:uppercase;-webkit-text-stroke:2px #120e08;paint-order:stroke fill;text-shadow:0 4px 0 rgba(0,0,0,.35),0 0 18px rgba(0,0,0,.35)}
+.cap{position:absolute;left:36px;right:96px;top:622px;text-align:center;font-family:var(--f-display);font-size:38px;line-height:1.02;color:#fff;text-transform:uppercase;-webkit-text-stroke:2px #120e08;paint-order:stroke fill;text-shadow:0 4px 0 rgba(0,0,0,.35),0 0 18px rgba(0,0,0,.35)}
 .cap .w{display:inline-block;margin:0 .12em}
 .cap .w.on{color:#ffcc3d;transform:scale(1.08)}
 .cap .w.key{color:#ffcc3d}
@@ -110,8 +110,15 @@ header.top h1 span{color:var(--gold)}
 .gt{color:#ffcc3d}
 .pill{display:inline-flex;align-items:center;gap:10px;background:#0f3b2c;color:#fff;font:800 20px var(--f-ui);padding:10px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .coin{flex:none;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c2,#e6b13c 55%,#a87510);box-shadow:0 2px 0 #7a520a,inset 0 0 0 3px rgba(255,255,255,.25);display:grid;place-items:center;font:400 15px var(--f-display);color:#7a520a}
-.card{background:rgba(255,251,242,.96);color:#1c160d;border-radius:20px;padding:16px 18px;box-shadow:0 14px 36px rgba(0,0,0,.35);font-family:var(--f-ui)}
+.card{background:rgba(255,251,242,.96);color:#1c160d;border-radius:18px;padding:10px 16px 12px;box-shadow:0 14px 36px rgba(0,0,0,.35);font-family:var(--f-ui)}
 .card h4{margin:0 0 6px;font:800 14px var(--f-ui);color:#0f5b41}
+.card h4 b{padding:0 6px;border-radius:5px;display:inline-block}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cols .c{display:flex;align-items:center;gap:10px;font:700 19px/1.15 var(--f-ui)}
+.cols .c small{display:block;font-weight:600;color:#6f6555;font-size:14px}
+.cols .big{font:400 38px/1 var(--f-display)}
+.cols .ok{margin-left:auto;color:#2f8a4c;font-size:24px;opacity:0}
+.coin.g{background:#0f5b41;color:#ffcc3d;box-shadow:none}
 .card .ln{display:flex;align-items:center;gap:12px;font:700 22px/1.2 var(--f-ui);margin-top:8px}
 .card .ln small{display:block;font-weight:600;color:#6f6555;font-size:15px}
 .badge{left:30px;top:126px;display:flex;align-items:center;gap:10px;background:rgba(15,59,44,.9);color:#fff;border-radius:12px;padding:8px 14px 8px 8px;font:800 16px var(--f-ui)}
@@ -120,14 +127,14 @@ header.top h1 span{color:var(--gold)}
 .sz{position:absolute;background:rgba(224,60,60,.28);outline:1px dashed rgba(255,120,120,.9);color:#fff;font:700 13px var(--f-ui);display:grid;place-items:center;text-align:center;z-index:50}
 .flash{position:absolute;inset:0;background:#fff;opacity:0}
 .spark{position:absolute;width:16px;height:16px;opacity:0;background:#fff5c8;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
-.prog{height:30px;border-radius:999px;background:#e7efe9;overflow:hidden;position:relative}
+.prog{height:22px;border-radius:999px;background:#e7efe9;overflow:hidden;position:relative}
 .prog .f{position:absolute;inset:0;width:0;background:linear-gradient(90deg,#f6d36b,#c8901d)}
-.steps{display:flex;justify-content:space-between;font:800 15px var(--f-ui);margin-top:8px;color:#3d4a40}
+.steps{display:flex;justify-content:space-between;font:800 14px var(--f-ui);margin-top:5px;color:#3d4a40}
 .bubble{background:#fff;color:#1c160d;border-radius:20px 20px 20px 6px;padding:12px 16px;font:700 20px var(--f-ui);box-shadow:0 10px 28px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center}
 .bubble .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#1f8a62,#0f3b2c)}
-.endcta{left:30px;right:90px;top:170px;text-align:center}
-.endcta .big{font:400 60px/1 var(--f-display);color:#fff;-webkit-text-stroke:3px #120e08;paint-order:stroke fill;text-transform:uppercase}
-.bag{width:86px;height:86px;margin:16px auto 0;border-radius:22px;background:#2463eb;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.endcta{left:30px;top:118px;transform-origin:50% 0;width:480px;display:flex;align-items:center;justify-content:center;gap:16px;text-align:center}
+.endcta .big{font:400 46px/1 var(--f-display);color:#fff;-webkit-text-stroke:3px #120e08;paint-order:stroke fill;text-transform:uppercase}
+.bag{flex:none;width:72px;height:72px;border-radius:20px;background:#2463eb;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 </style>
 </head>
 <body>
@@ -224,11 +231,11 @@ header.top h1 span{color:var(--gold)}
     </div>
     <div class="pane" id="pane-hk" role="tabpanel" hidden>
       <div class="prose">
-        <p><b>Hook (0:00–0:04):</b> video terus mula dengan kitak pegang syiling sambil cakap "Tangan kamek ada 5 dinar dan 10 dinar". Atas gambar, tiga baris teks besar muncul satu-satu ikut apa yang kitak sebut:</p>
+        <p><b>Hook (0:00–0:04):</b> video terus mula dengan kitak pegang syiling sambil cakap "Tangan kamek ada 5 dinar dan 10 dinar". Di ruang atas kepala (tak tutup muka), teks besar muncul satu-satu ikut apa yang kitak sebut:</p>
         <ul>
           <li>"5 DINAR = UMRAH" bila kitak sebut 5 dinar</li>
           <li>"10 DINAR = UMRAH 2 ORANG" bila kitak sebut 10 dinar</li>
-          <li>"15 DINAR = HAJI?" dengan bunyi impact</li>
+          <li>Lepas tu kedua-dua baris diganti dengan "15 DINAR = HAJI?" besar, dengan bunyi impact</li>
         </ul>
         <p>Penonton terus nampak nilai video dalam 4 saat pertama, dan soalan "15 dinar = haji?" buat mereka tengok sampai habis. Senyap 0.9s di awal pun dibuang.</p>
         <p><b>Ending:</b> "Boleh bantu kitak" yang berulang dibuang, jadi video tamat terus dengan CTA "klik beg biru di bawah".</p>
@@ -246,7 +253,7 @@ const SRC_DUR = 117.74;
 const CAPS = [
  [0.87,2.5,"Tangan kamek ada"],[2.54,3.35,"*5 dinar*"],[3.36,4.7,"dan *10 dinar*."],
  [6.47,8.55,"So setiap"],[8.58,10.5,"*5 dinar* iaitu"],[10.53,12.4,"*21.25 gram*"],[12.44,13.7,"dan *10 dinar*"],[13.74,15.2,"*42.5 gram* tu"],[15.26,16.73,"ada matlamatnya tersendiri lah."],
- [18.7,20.27,"If kita nak adakan hajat tu."],
+ [18.7,20.27,"If kitak nak adakan *emas* ini."],
  [20.53,22.47,"So 5 dinar tu, let's say lah,"],
  [28.07,29.15,"kita nak pergi *umrah*,"],[29.18,30.6,"package *11 ribu*"],[30.64,31.5,"kita dah boleh dapat,"],
  [32.4,33.55,"kita boleh bayar"],[33.6,34.13,"dengan *5 dinar*."],
@@ -370,89 +377,87 @@ const T={ at:srcToOut };
 const rel=(a,b)=>T.at(a)-T.at(b);
 const GFX=[];
 function G(srcAt,srcEnd,name,make,draw,sfx=[]){ GFX.push({srcAt,srcEnd,name,make,draw,sfx}); }
-const dropIn=(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.3,.25); e.style.transform=`translateY(${(1-ease.back(ramp(lt,0,.4)))*-60}px)`; };
+const dropIn=(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.3,.25); e.style.transform=`translateY(${(1-ease.out(ramp(lt,0,.4)))*14}px)`; };
 const reveal=(x,lt,at,dx=0,dy=20)=>{ const k=ramp(lt,at,.3); x.style.opacity=ramp(lt,at,.12); x.style.transform=`translate(${(1-ease.back(k))*dx}px,${(1-ease.back(k))*dy}px)`; };
 const coin=n=>`<span class="coin">${n}</span>`;
 
+// All graphics live in the "top band" (y 112-214): below TikTok's top bar, above the face.
+const BAND="left:30px;top:112px;width:480px";
+const cols=(a,b)=>`<div class="cols"><div class="c a">${a}</div><div class="c b">${b}</div></div>`;
+
 // 1. HOOK
-G(0.87,4.7,"Hook: 5 DINAR = UMRAH, 10 DINAR = UMRAH 2 ORANG, 15 DINAR = HAJI?",()=>el(`
-  <div class="hl l1" style="top:132px;font-size:64px"><span class="gt">5 DINAR</span> = UMRAH</div>
-  <div class="hl l2" style="top:214px;font-size:42px"><span class="gt">10 DINAR</span> = UMRAH 2 ORANG</div>
-  <div class="hl l3" style="top:278px;font-size:58px"><span style="background:#ffcc3d;color:#120e08;-webkit-text-stroke:0;padding:2px 16px;border-radius:10px;display:inline-block">15 DINAR = HAJI?</span></div>`,"",FULL),
+G(0.87,4.7,"Hook: 5 DINAR = UMRAH, 10 DINAR = UMRAH 2 ORANG, lalu 15 DINAR = HAJI?",()=>el(`
+  <div class="hl l1" style="top:114px;font-size:48px"><span class="gt">5 DINAR</span> = UMRAH</div>
+  <div class="hl l2" style="top:170px;font-size:34px"><span class="gt">10 DINAR</span> = UMRAH 2 ORANG</div>
+  <div class="hl l3" style="top:120px;font-size:60px"><span style="background:#ffcc3d;color:#120e08;-webkit-text-stroke:0;padding:0 18px;border-radius:12px;display:inline-block">15 DINAR = HAJI?</span></div>`,"",FULL),
 (e,lt,dur)=>{ e.style.opacity=1-ramp(lt,dur-.2,.2); const [a,b,c]=e.children;
-  const t1=rel(2.54,0.87),t2=rel(4.1,0.87),t3=rel(4.45,0.87);
-  const k1=ease.back(ramp(lt,t1,.35)); a.style.opacity=ramp(lt,t1,.1); a.style.transform=`scale(${.4+.6*k1})`;
-  const k2=ease.back(ramp(lt,t2,.3)); b.style.opacity=ramp(lt,t2,.1); b.style.transform=`translateX(${(1-k2)*-260}px)`;
-  const k3=ease.back(ramp(lt,t3,.3)); c.style.opacity=ramp(lt,t3,.08); c.style.transform=`scale(${.5+.5*k3}) rotate(${(1-k3)*-6}deg)`; },
+  const t1=rel(2.54,0.87),t2=rel(4.1,0.87),t3=rel(4.45,0.87), gone=1-ramp(lt,t3,.12);
+  const k1=ease.back(ramp(lt,t1,.35)); a.style.opacity=ramp(lt,t1,.1)*gone; a.style.transformOrigin="50% 0"; a.style.transform=`scale(${.4+.6*k1})`;
+  const k2=ease.back(ramp(lt,t2,.3)); b.style.opacity=ramp(lt,t2,.1)*gone; b.style.transform=`translateX(${(1-k2)*-260}px)`;
+  const k3=ease.back(ramp(lt,t3,.3)); c.style.opacity=ramp(lt,t3,.08); c.style.transformOrigin="50% 0"; c.style.transform=`scale(${.5+.5*k3}) rotate(${(1-k3)*-6}deg)`; },
 [["@2.54","whoosh"],["@4.1","swoosh"],["@4.45","impact"]]);
 
-// 2. Weights card
-G(8.58,16.73,"Kad berat: 5 dinar = 21.25g, 10 dinar = 42.5g",()=>el(`<div class="card" style="width:400px"><h4>1 dinar = 4.25 gram emas</h4>
-  <div class="ln a">${coin(5)}<span>5 dinar<small>21.25 gram</small></span></div>
-  <div class="ln b">${coin(10)}<span>10 dinar<small>42.5 gram</small></span></div></div>`,"","left:30px;top:190px"),
+// 2. Weights
+G(8.58,16.73,"Kad berat: 5 dinar = 21.25g, 10 dinar = 42.5g",()=>el(`<div class="card"><h4>1 dinar = 4.25 gram emas</h4>
+  ${cols(`${coin(5)}<span>5 dinar<small>21.25 gram</small></span>`,`${coin(10)}<span>10 dinar<small>42.5 gram</small></span>`)}</div>`,"",BAND),
 (e,lt,dur)=>{ dropIn(e,lt,dur); reveal(e.querySelector(".a"),lt,rel(10.53,8.58),-30,0); reveal(e.querySelector(".b"),lt,rel(12.72,8.58),-30,0); },
 [[0,"swoosh"],["@10.53","pop"],["@12.72","pop"]]);
 
 // 3. Umrah
-G(28.07,34.13,"Kad: pakej umrah ~RM11 ribu = 5 dinar",()=>el(`<div class="card" style="width:400px"><h4>Pakej umrah</h4>
-  <div class="ln"><span style="font:400 48px var(--f-display)">RM<span class="num">0</span></span></div>
-  <div class="ln pay">${coin(5)}<span>Boleh bayar dengan 5 dinar</span></div></div>`,"","left:30px;top:190px"),
-(e,lt,dur)=>{ dropIn(e,lt,dur); const t0=rel(29.18,28.07); e.querySelector(".num").textContent=Math.round(11000*ease.out(ramp(lt,t0,.9))).toLocaleString("en-MY");
-  reveal(e.querySelector(".pay"),lt,rel(33.6,28.07),0,20); },
+G(28.07,34.13,"Kad: pakej umrah RM11 ribu = 5 dinar",()=>el(`<div class="card"><h4>✈ Pakej umrah</h4>
+  ${cols(`<span class="big">RM<span class="num">0</span></span>`,`${coin(5)}<span>Bayar dengan<small>5 dinar</small></span>`)}</div>`,"",BAND),
+(e,lt,dur)=>{ dropIn(e,lt,dur); e.querySelector(".num").textContent=Math.round(11000*ease.out(ramp(lt,rel(29.18,28.07),.9))).toLocaleString("en-MY");
+  reveal(e.querySelector(".b"),lt,rel(33.6,28.07),-30,0); },
 [[0,"swoosh"],["@29.18","tick"],["@29.6","tick"],["@33.6","chaching"]]);
-G(28.07,47.93,"Label bab: Umrah",()=>el(`<span class="n">✈</span>Umrah`,"badge"),
-(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.3,.3); e.style.transform=`translateX(${(1-ease.out(ramp(lt,0,.35)))*-200}px)`; },[]);
 
 // 4. 10 dinar price
-G(37.8,40.9,"Harga 10 dinar hari ini ≈ RM22K",()=>el(`<div class="card" style="width:400px;display:flex;gap:14px;align-items:center">${coin(10)}<div><h4 style="margin:0">10 dinar hari ini</h4><div style="font:400 50px/1 var(--f-display)">≈ RM<span class="num">0</span></div></div></div>`,"","left:30px;top:190px"),
+G(37.8,40.9,"Harga 10 dinar hari ini ≈ RM22K",()=>el(`<div class="card"><h4>Harga hari ini</h4>
+  ${cols(`${coin(10)}<span>10 dinar</span>`,`<span class="big">≈ RM<span class="num">0</span></span>`)}</div>`,"",BAND),
 (e,lt,dur)=>{ dropIn(e,lt,dur); e.querySelector(".num").textContent=Math.round(22000*ease.out(ramp(lt,rel(40.04,37.8)-.6,.9))).toLocaleString("en-MY"); },
 [[0,"swoosh"],["@40.04","chaching"]]);
 
-// 5. Two persons / exclusive
-G(44.13,60.4,"Dua pilihan 10 dinar: umrah 2 orang atau pakej eksklusif",()=>el(`<div class="card" style="width:400px"><h4>10 dinar boleh untuk</h4>
-  <div class="ln a"><span class="coin" style="background:#0f5b41;color:#fff;box-shadow:none">2×</span><span>Umrah 2 orang<small>pakej basic</small></span></div>
-  <div class="ln b"><span class="coin" style="background:#0f5b41;color:#ffcc3d;box-shadow:none">★</span><span>Umrah 1 orang<small>pakej eksklusif</small></span></div></div>`,"","left:30px;top:190px"),
-(e,lt,dur)=>{ dropIn(e,lt,dur); reveal(e.querySelector(".a"),lt,rel(46.56,44.13),-30,0); const b=e.querySelector(".b"); reveal(b,lt,rel(57.14,44.13),-30,0); },
+// 5. Two options
+G(44.13,60.4,"Dua pilihan 10 dinar: umrah 2 orang atau pakej eksklusif",()=>el(`<div class="card"><h4>✈ 10 dinar boleh untuk</h4>
+  ${cols(`<span class="coin g">2×</span><span>Umrah 2 orang<small>pakej basic</small></span>`,`<span class="coin g">★</span><span>Umrah eksklusif<small>1 orang</small></span>`)}</div>`,"",BAND),
+(e,lt,dur)=>{ dropIn(e,lt,dur); reveal(e.querySelector(".a"),lt,rel(46.56,44.13),-30,0); reveal(e.querySelector(".b"),lt,rel(57.14,44.13),-30,0); },
 [[0,"swoosh"],["@46.56","pop"],["@57.14","sparkle"]]);
 
 // 6. Haji
-G(65.67,72.03,"Label bab: Haji muassasah",()=>el(`<span class="n">15</span>Haji muassasah`,"badge"),
-(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.3,.3); e.style.transform=`translateX(${(1-ease.out(ramp(lt,0,.35)))*-200}px)`; },[[0,"whoosh"]]);
-G(68.9,72.03,"Stamp '15 DINAR = HAJI' + sparkle",()=>{ const e=el(`<div class="stamp" style="top:190px">15 DINAR<br><span style="color:#fff">= HAJI</span></div>`,"",FULL);
-  for(let i=0;i<9;i++){ const s=document.createElement("div"); s.className="spark"; s.style.left=(60+((i*97)%360))+"px"; s.style.top=(170+((i*53)%180))+"px"; s.dataset.d=((i*0.07)%0.6).toFixed(2); e.appendChild(s);} return e; },
-(e,lt,dur)=>{ e.style.opacity=1-ramp(lt,dur-.2,.2); const s=e.children[0]; const a=ramp(lt,0,.25); s.style.transform=`scale(${1.8-.8*ease.out(a)}) rotate(-4deg)`; s.style.opacity=a;
+G(65.67,68.9,"Label: Haji muassasah",()=>el(`<div class="card" style="display:flex;align-items:center;gap:12px">${coin(15)}<span style="font:800 26px var(--f-ui)">Haji muassasah</span></div>`,"","left:30px;top:124px"),
+(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.3,.2); e.style.transform=`translateX(${(1-ease.out(ramp(lt,0,.35)))*-300}px)`; },[[0,"whoosh"]]);
+G(68.9,72.03,"Stamp '15 DINAR = HAJI' + sparkle",()=>{ const e=el(`<div class="stamp" style="top:136px;font-size:60px;white-space:nowrap">15 DINAR <span style="color:#fff">= HAJI</span></div>`,"",FULL);
+  for(let i=0;i<9;i++){ const s=document.createElement("div"); s.className="spark"; s.style.left=(50+((i*97)%440))+"px"; s.style.top=(116+((i*37)%70))+"px"; s.dataset.d=((i*0.07)%0.6).toFixed(2); e.appendChild(s);} return e; },
+(e,lt,dur)=>{ e.style.opacity=1-ramp(lt,dur-.2,.2); const s=e.children[0]; const a=ramp(lt,0,.25); s.style.transformOrigin="50% 0"; s.style.transform=`scale(${1.3-.3*ease.out(a)}) rotate(-2deg)`; s.style.opacity=a;
   e.querySelectorAll(".spark").forEach(sp=>{ const k=ramp(lt,+sp.dataset.d,.5); sp.style.opacity=Math.sin(k*Math.PI); sp.style.transform=`scale(${.4+k*1.4}) rotate(${k*90}deg)`; }); },
 [[0,"impact"],[.1,"sparkle"]]);
 
 // 7. Question
-G(72.37,75.9,"Soalan: MACAM MANA NAK DAPATKAN 15 DINAR?",()=>el(`<div class="flash"></div><div class="hl" style="top:160px;font-size:58px;line-height:1">MACAM MANA<br>NAK DAPATKAN<br><span class="gt">15 DINAR?</span></div>`,"",FULL),
-(e,lt,dur)=>{ e.style.opacity=1; const [f,t]=e.children; f.style.opacity=.7*(1-ramp(lt,0,.25)); const a=ease.back(ramp(lt,.05,.35)); t.style.transform=`scale(${.5+.5*a})`; t.style.opacity=Math.min(ramp(lt,.05,.1),1-ramp(lt,dur-.2,.2)); },
+G(72.37,75.9,"Soalan: MACAM MANA NAK DAPATKAN 15 DINAR?",()=>el(`<div class="hl" style="top:114px;font-size:40px;line-height:1">MACAM MANA NAK DAPATKAN<br><span class="gt" style="font-size:48px">15 DINAR?</span></div>`,"",FULL),
+(e,lt,dur)=>{ e.style.opacity=1; const t=e.children[0]; const a=ease.back(ramp(lt,.05,.35)); t.style.transformOrigin="50% 0"; t.style.transform=`scale(${.5+.5*a})`; t.style.opacity=Math.min(ramp(lt,.05,.1),1-ramp(lt,dur-.2,.2)); },
 [[0,"whoosh"],[.05,"impact"]]);
 
-// 8. Save little by little
-G(81.53,92.9,"Progress: simpan sedikit demi sedikit dalam akaun GAP",()=>el(`<div class="card" style="width:400px"><h4>Akaun emas GAP</h4><div class="prog"><div class="f"></div></div><div class="steps"><span>0</span><span class="cur">0.0 dinar</span><span>15 dinar</span></div></div>`,"","left:30px;top:190px"),
+// 8. GAP savings
+G(81.53,92.9,"Progress: simpan sedikit demi sedikit dalam akaun GAP",()=>el(`<div class="card"><h4>Akaun emas <b class="gap">GAP</b> <span class="gapx">· Gold Accumulation Program</span></h4><div class="prog"><div class="f"></div></div><div class="steps"><span>0</span><span class="cur">0.0 dinar</span><span>15 dinar</span></div></div>`,"",BAND),
 (e,lt,dur)=>{ dropIn(e,lt,dur); const pts=[83.14,83.56,83.78,89.8,90.18,90.42].map(x=>rel(x,81.53)); let p=0; pts.forEach(t=>p+=0.12*ease.out(ramp(lt,t,.3)));
-  e.querySelector(".f").style.width=(p*100)+"%"; e.querySelector(".cur").textContent=(p*15).toFixed(1)+" dinar"; },
-[["@83.14","coin"],["@83.56","coin"],["@83.78","coin"],["@89.8","coin"],["@90.18","coin"],["@90.42","coin"]]);
-G(86.13,88.1,"Title: GAP = Gold Accumulation Program",()=>el(`<div class="hl" style="top:360px;right:90px;font-size:96px;line-height:.9"><span class="gt">GAP</span></div><div style="position:absolute;left:30px;right:90px;top:455px;text-align:center;font:800 20px var(--f-ui);color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)">GOLD ACCUMULATION PROGRAM</div>`,"",FULL),
-(e,lt,dur)=>{ e.style.opacity=1-ramp(lt,dur-.2,.2); const [t,s]=e.children; const a=ease.back(ramp(lt,0,.35)); t.style.transform=`scale(${.4+.6*a})`; t.style.opacity=ramp(lt,0,.1); reveal(s,lt,.4,0,16); },
-[[0,"whoosh"]]);
+  e.querySelector(".f").style.width=(p*100)+"%"; e.querySelector(".cur").textContent=(p*15).toFixed(1)+" dinar";
+  const tg=rel(86.13,81.53), g=e.querySelector(".gap"), x=e.querySelector(".gapx"); const k=ramp(lt,tg,.3);
+  g.style.background=k>0?"#ffcc3d":"transparent"; g.style.transform=`scale(${1+.25*Math.sin(Math.PI*clamp((lt-tg)/.4))})`; x.style.opacity=k; },
+[["@83.14","coin"],["@83.56","coin"],["@83.78","coin"],["@86.13","swoosh"],["@89.8","coin"],["@90.18","coin"],["@90.42","coin"]]);
 
 // 9. Milestones
-G(98.42,105.27,"Sasaran: 5 dinar pertama → 10 dinar",()=>el(`<div class="card" style="width:400px"><h4>Sasaran simpanan</h4>
-  <div class="ln a">${coin(5)}<span>5 dinar pertama</span><span class="ok" style="margin-left:auto;color:#2f8a4c;font-size:28px;opacity:0">✓</span></div>
-  <div class="ln b">${coin(10)}<span>Sampai 10 dinar</span><span class="ok" style="margin-left:auto;color:#2f8a4c;font-size:28px;opacity:0">✓</span></div></div>`,"","left:30px;top:190px"),
+G(98.42,105.27,"Sasaran: 5 dinar pertama → 10 dinar",()=>el(`<div class="card"><h4>Sasaran simpanan</h4>
+  ${cols(`${coin(5)}<span>5 dinar pertama</span><span class="ok">✓</span>`,`${coin(10)}<span>Sampai 10 dinar</span><span class="ok">✓</span>`)}</div>`,"",BAND),
 (e,lt,dur)=>{ dropIn(e,lt,dur); const ta=rel(100.14,98.42),tb=rel(104.04,98.42); reveal(e.querySelector(".a"),lt,ta,-30,0); reveal(e.querySelector(".b"),lt,tb,-30,0);
   const ok=e.querySelectorAll(".ok"); ok[0].style.opacity=ramp(lt,ta+.6,.2); ok[1].style.opacity=ramp(lt,tb+.5,.2); },
 [[0,"swoosh"],["@100.14","pop"],["@100.8","ding"],["@104.04","pop"],["@104.6","ding"]]);
 
 // 10. PM bubble
-G(110.7,111.9,"Bubble 'PM kamek'",()=>el(`<div class="bubble"><span class="av"></span>PM kamek untuk mula</div>`,"","left:40px;top:520px"),
-(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.15,.2); const a=ease.back(ramp(lt,0,.35)); e.style.transform=`translateY(${(1-a)*40}px) scale(${.7+.3*a})`; },[[0,"notif"]]);
+G(110.7,111.9,"Bubble 'PM kamek'",()=>el(`<div class="bubble"><span class="av"></span>PM kamek untuk mula</div>`,"","left:30px;top:126px"),
+(e,lt,dur)=>{ e.style.opacity=life(lt,dur,.15,.2); const a=ease.back(ramp(lt,0,.35)); e.style.transform=`translateY(${(1-a)*-30}px) scale(${.7+.3*a})`; },[[0,"notif"]]);
 
 // 11. CTA
-G(114.98,116.93,"End card: klik beg biru di bawah",()=>el(`<div class="big">KLIK <span style="color:#7fb0ff">BEG BIRU</span><br>DI BAWAH</div><div style="font:800 20px var(--f-ui);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6);margin-top:10px">untuk mula simpan dinar emas</div><div class="bag"><svg width="44" height="44" viewBox="0 0 44 44"><path d="M8 15h28l-2 24H10z" fill="#fff"/><path d="M15 15v-3a7 7 0 0 1 14 0v3" fill="none" stroke="#fff" stroke-width="3.5"/></svg></div>`,"endcta"),
-(e,lt,dur)=>{ e.style.opacity=ramp(lt,0,.2); const a=ease.back(ramp(lt,0,.4)); e.style.transform=`scale(${.7+.3*a})`; e.querySelector(".bag").style.transform=`translateY(${Math.abs(Math.sin(lt*4))*14}px)`; },
+G(114.98,116.93,"End card: klik beg biru di bawah",()=>el(`<div class="big">KLIK <span style="color:#7fb0ff">BEG BIRU</span><br>DI BAWAH</div><div class="bag"><svg width="40" height="40" viewBox="0 0 44 44"><path d="M8 15h28l-2 24H10z" fill="#fff"/><path d="M15 15v-3a7 7 0 0 1 14 0v3" fill="none" stroke="#fff" stroke-width="3.5"/></svg></div>`,"endcta"),
+(e,lt,dur)=>{ e.style.opacity=ramp(lt,0,.2); const a=ease.out(ramp(lt,0,.4)); e.style.transform=`scale(${.7+.3*a})`; e.querySelector(".bag").style.transform=`translateY(${Math.abs(Math.sin(lt*4))*10}px)`; },
 [[0,"whoosh"],[.3,"ding"]]);
 
 const PUNCH=[[0.87,.14,1.0],[28.07,.08,.6],[68.9,.12,.7],[72.37,.12,.8],[114.98,.08,.8]];
@@ -671,7 +676,7 @@ const fxRows=$("fxRows");
 GFX.slice().sort((a,b)=>a.at-b.at).forEach(g=>{ const b=document.createElement("button"); b.className="row fxrow";
   b.appendChild(mkSpan("tc",fmt(g.at))); const tx=mkSpan("tx",g.name); const why=mkSpan("why",g.dur.toFixed(1)+"s · SFX: "+(g.sfxT.map(x=>x[1]).join(", ")||"tiada")); tx.appendChild(why); b.appendChild(tx); b.appendChild(mkSpan("tag move","Animasi"));
   b.onclick=()=>seekOut(g.at+0.01); fxRows.appendChild(b); });
-[["semua","Zoom 100% / 107% berselang setiap cut supaya jump cut nampak sengaja, dan "+PUNCH.length+" punch-in zoom pada momen penting","Motion"],
+[["semua","Zoom 100% / 107% berselang setiap cut supaya jump cut nampak sengaja, dan "+PUNCH.length+" punch-in zoom pada momen penting. Semua grafik diletak di ruang atas kepala dan caption di bawah dagu, jadi mata dan muka tak pernah ditutup.","Motion"],
  ["0:00–akhir","Muzik latar lembut 72 BPM: pad hangat, piano jarang, bass lembut dengan reverb. Volume rendah di bawah suara, fade in dan fade out.","Muzik"]]
 .forEach(([tc,txt,tag])=>{ const d=document.createElement("div"); d.className="row fxrow"; d.style.cursor="default"; d.appendChild(mkSpan("tc",tc)); d.appendChild(mkSpan("tx",txt)); d.appendChild(mkSpan("tag keep",tag)); fxRows.appendChild(d); });
 
